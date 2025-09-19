@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 1900.00
+    },
+    {
+      "id": 2,
+      "name": "Airpods Max",
+      "price": 650.99
+    },
+    {
+      "id": 6,
+      "name": "Headphones",
+      "price": 89.99
+    }
+  ]
+}
